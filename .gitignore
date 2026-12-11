@@ -1,2 +1,7 @@
 .freebuff/
 .cloud-attachments/
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+*.log
